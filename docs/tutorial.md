@@ -37,7 +37,7 @@ The preview window on the far right of the screen gives a translation of what th
  
 ## Compile and Run Your Predicate
  
-Press `Ctrl/Cmd+Shift+C` (**File > Compile Current Tab**) to turn your blocks into Alloy. The generated code replaces the predicate's body in the text editor on the left. If the blocks are incomplete, Shakudo highlights the block that's missing an input.
+Press `Ctrl/Cmd+Shift+C` (**File > Compile Current Tab**) to turn your blocks into Alloy. The generated code replaces the predicate code in the underlying Alloy file. If any block structures are incorrect, Shakudo highlights the block that's missing an input and the preview window will highlight in red what the error is caused by.
 
 Press `Ctrl/Cmd+Shift+R` (**File > Run**) to run the Alloy Analyzer on the code inside of the editor. This will open
 an Alloy window, showing you instances that satisfy your contraints. Pleasre refer to Alloy's official documentation to learn more about how to interact with the opened window.
@@ -50,7 +50,7 @@ Switch to the test view with `Ctrl/Cmd+Shift+T` (**File > Test**). Open the test
  
 ![Creating a test](gifs/create_test.gif)
  
-Selecting the test opens its canvas. Open the atoms drawer and drag atoms onto the canvas. Then drag from the connection node on one atom to another to add a relation. Valid targets are highlighted green, and Shakudo warns you if a connection would break a multiplicity constraint.
+Selecting the test opens its canvas. Open the atoms drawer and drag atoms onto the canvas. Then drag from the connection node on one atom to another to add a relation. Valid targets are highlighted green, and Shakudo warns you if a connection would break a multiplicity constraint. Many shortcuts are offered inside the test canvas including copy `Ctrl/C`, paste `Ctrl/V`, drag to highlight `Space/Left mouse and Drag`, and others listed inside the shortcuts menu (keyboard button on the far right inside the canvas)
  
 ![Adding atoms and connections](gifs/add_atoms.gif)
  
