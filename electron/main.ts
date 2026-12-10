@@ -14,6 +14,16 @@ import { syncProjectStructure } from "./crucibleImport";
 
 var prompt = require('electron-prompt');
 
+const icon = path.join(
+  __dirname,
+  '../../public/assets/icons',
+  process.platform === 'win32' ? 'icon.ico' : 'icon.png'
+);
+
+app.whenReady().then(() => {
+  if (!app.isPackaged) app.dock?.setIcon(icon);
+});
+
 /*
  * Hold onto the main window and a file string.
  */
@@ -216,7 +226,8 @@ async function createWindow() {
 		webPreferences: {
 			nodeIntegration: true,
 			contextIsolation: false
-		}
+		},
+		icon
 	});
 
 	/**

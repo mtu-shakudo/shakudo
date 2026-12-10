@@ -106,18 +106,21 @@
 				"dmg"
 			],
 			"category": "public.app-category.education",
-			"identity": null
+			"identity": null,
+			"icon": "public/assets/icons/icon.icns"
 		},
 		"win": {
 			"target": [
 				"portable"
-			]
+			],
+			"icon": "public/assets/icons/icon.ico"
 		},
 		"linux": {
 			"target": [
 				"AppImage"
 			],
-			"category": "Education"
+			"category": "Education",
+			"icon": "public/assets/icons/icon.png"
 		},
 		"directories": {
 			"buildResources": "assets",

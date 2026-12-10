@@ -19,7 +19,7 @@ When you launch Shakudo, you'll see the project selection screen. Choose **New P
  
 ![Creating a project](gifs/new_project.gif)
  
-If the file has no Shakudo formatting, Shakudo converts it when it opens. TODO: describe what the converted file looks like.
+If the file has no Shakudo formatting, Shakudo converts it when it opens.
  
 ## Build a Predicate with Blocks
  
