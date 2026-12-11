@@ -59,7 +59,19 @@ Refer to the instructions in [Architecture](docs/architecture.md): how the proce
  
 **Building a release**
  
-TODO: How to use GitHub Actions
+The "Build app" GitHub Action (`.github/workflows/release.yml`) builds the macOS, Windows and Linux apps, with Java bundled.
+ 
+- **Test build:** in the repo's Actions tab, pick "Build app" and choose "Run workflow". Each platform's build is attached to the run as a download.
+- **Release:** bump `version` in `package.json` (release files are named from it), commit and push, then push a tag that starts with `v`:
+ 
+```
+git tag v0.6.0
+git push origin v0.6.0
+```
+ 
+The tag builds all three platforms and attaches them to a GitHub Release for that tag, in about 7 minutes. If one platform is cancelled because no runner was free (it happens to macOS), re-run just the failed job from the run's page; its file is added to the same release.
+ 
+To build on your own machine instead:
  
 ```
 yarn build
